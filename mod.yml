@@ -1,0 +1,12 @@
+title: Kingdom Hearts II - Re:Fined | Pumpkin Hilloween Town [Slot 2]
+originalAuthor: Unknown
+description: Replaces the Halloween Town music with the custom mix created by Marcy Nabors in ReFined's slot 2.
+game: kh2
+dependencies: 
+assets:
+- name: bgm_3rd\music144.win32.scd
+  method: copy
+  platform: pc
+  package: kh2_fifth
+  source:
+  - name: bgm_3rd\music144.win32.scd
